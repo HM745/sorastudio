@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SORA Studio | Bőrfiatalítás és gyógymasszázs, Budapest II. kerület</title>
+<meta name="description" content="SORA Studio, Budapest II. kerület, Pesthidegkút: foto-elektroporációs bőrfiatalítás, Smart Hydron AI arcregenerálás, fejbőr- és hajkezelés, prémium gyógymasszázs.">
+<link rel="icon" href="pictures/logo-kicsi.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@400;600&family=Sofia+Sans+Extra+Condensed:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.dataset.theme = localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');</script>
+</head>
+<body id="top">
+
+<p class="promo">Bevezető csomagajánlatok nyitási kedvezménnyel</p>
+
+<header>
+  <nav aria-label="Fő menü">
+    <a href="#rolunk">Rólunk</a>
+    <a href="#foglalas">Foglalás</a>
+    <a href="#szakemberek">Szakemberek</a>
+    <a href="#ujdonsagok">Újdonságok</a>
+    <a href="#kezelesek">Kezelések</a>
+    <a href="#masszazs">Masszázs</a>
+    <a href="#csomagok">Csomagok</a>
+    <a href="#eredmenyek">Eredmények</a>
+    <a href="#gyik">GYIK</a>
+  </nav>
+  <a class="button" href="#foglalas">Időpontot foglalok</a>
+  <button class="theme" type="button" aria-label="Világos mód" title="Világos vagy sötét mód">
+    <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+    <svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+  </button>
+  <a class="mark" href="#top"><img src="pictures/logo-kicsi.jpg" width="320" height="320" alt="SORA Health &amp; Beauty, az oldal tetejére"></a>
+</header>
+
+<main>
+
+  <!-- Körhinta, teljes szélességű diákkal. Az 1. dia maga a logó.
+       Saját fotóhoz az <img> src értékét (fekvő kép, kb. 1920×1000) és a <source> srcset értékét
+       (telefonra, négyzetes kép) kell átírni. -->
+  <section class="hero" aria-roledescription="körhinta" aria-label="Kiemelt ajánlatok">
+    <div class="slide">
+      <h1><img src="pictures/logo.webp" width="1500" height="1500" alt="SORA Health &amp; Beauty"></h1>
+      <p>Élvezd a bőrfiatalítás új dimenzióját a II. kerület szívében!</p>
+      <a class="button" href="#foglalas">Időpontot foglalok</a>
+    </div>
+    <div class="slide photo" inert>
+      <picture>
+        <source media="(max-width: 900px) and (orientation: portrait)" srcset="pictures/modell-1.jpg">
+        <img src="pictures/modell-1-szeles.jpg" alt="" class="right">
+      </picture>
+      <h2>Royal Glow csomag</h2>
+      <p>Azonnal feszesebb, feltöltött, selymes és ragyogó arcbőr, fontos események előtt is.</p>
+      <a class="button" href="#foglalas">Időpontot foglalok</a>
+    </div>
+    <div class="slide photo" inert>
+      <picture>
+        <source media="(max-width: 900px) and (orientation: portrait)" srcset="pictures/modell-2.jpg">
+        <img src="pictures/modell-2-szeles.jpg" alt="">
+      </picture>
+      <h2>MezoLux ST kezelés</h2>
+      <p>Sejtszintű bőrfiatalítás és mélyrétegű hatóanyag-bevitel, tű és fájdalom nélkül.</p>
+      <a class="button" href="#mezolux">Részletek</a>
+    </div>
+    <div class="slide photo" inert>
+      <picture>
+        <source media="(max-width: 900px) and (orientation: portrait)" srcset="pictures/modell-3.jpg">
+        <img src="pictures/modell-3-szeles.jpg" alt="" class="right">
+      </picture>
+      <h2>Fejbőr és haj</h2>
+      <p>Mélyrétegű ápolás személyre szabott szérumokkal a dús, egészséges hajért.</p>
+      <a class="button" href="#haj">Részletek</a>
+    </div>
+    <div class="slide photo" inert>
+      <picture>
+        <source media="(max-width: 900px) and (orientation: portrait)" srcset="pictures/modell-4.jpg">
+        <img src="pictures/modell-4-szeles.jpg" alt="">
+      </picture>
+      <h2>Smart Hydron AI</h2>
+      <p>Mélytisztítás, hidroabrázió és hatóanyag-bevitel a ragyogó, hidratált bőrképért.</p>
+      <a class="button" href="#hydron">Részletek</a>
+    </div>
+    <div class="hero-nav">
+      <button class="arrow" type="button" data-step="-1" aria-label="Előző dia"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="dot" type="button" aria-label="1. dia" aria-current="true"></button>
+      <button class="dot" type="button" aria-label="2. dia"></button>
+      <button class="dot" type="button" aria-label="3. dia"></button>
+      <button class="dot" type="button" aria-label="4. dia"></button>
+      <button class="dot" type="button" aria-label="5. dia"></button>
+      <button class="play" type="button" aria-label="Megállítás"></button>
+      <button class="arrow" type="button" data-step="1" aria-label="Következő dia"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+  </section>
+
+  <div class="trust">
+    <p><strong>Nyitva</strong> hétfőtől péntekig 10–20, szombaton 10–18, vasárnap 10–12 óráig</p>
+    <p>1029 Budapest, Muhar utca 7.</p>
+  </div>
+
+  <section id="rolunk" class="split" aria-labelledby="rolunk-cim">
+    <div>
+      <h2 id="rolunk-cim">Rólunk</h2>
+      <p class="lead">A SORA Studio egyetlen prémium környezetben kapcsolja össze a szépségápolást, a modern professzionális technológiákat és a mélyreható regenerációt.</p>
+      <p>Nem sablonkezelésekben gondolkodunk: minden vendégnél az egyéni állapotot és célokat szem előtt tartva választjuk ki a legmegfelelőbb eljárást. Nem a vendéget igazítjuk a kezeléshez, hanem a kezelést a vendéghez.</p>
+      <p>A szalon csendes, zöldövezeti környezetben vár a II. kerületben, Pesthidegkúton. A kezelések előtt és után a privát terasz- és pihenőkertünkben hangolódhatsz át.</p>
+    </div>
+    <ul class="numbers">
+      <li><strong>32+</strong> szakmai oklevél és elismerés</li>
+      <li><strong>6</strong> specializált MezoLux ST kezelőfej</li>
+      <li><strong>4</strong> lépéses Smart Hydron AI arcregenerálás</li>
+      <li><strong>7</strong> nap nyitva a héten</li>
+    </ul>
+  </section>
+
+  <section class="partners" aria-labelledby="technologia-cim">
+    <h3 id="technologia-cim">Technológia és szaktudás</h3>
+    <ul>
+      <li>MezoLux ST</li>
+      <li>Smart Hydron AI</li>
+      <li>Fénymátrix-terápia</li>
+      <li>Gyógymasszázs</li>
+    </ul>
+  </section>
+
+  <section id="kezelesek" aria-labelledby="kezelesek-cim">
+    <h2 id="kezelesek-cim">Kezelések</h2>
+    <p class="lead">Látványos bőrfiatalítás sebészeti beavatkozás nélkül, a fejbőr és a haj ápolása, valamint gyógymasszázs egy helyen.</p>
+    <ul class="cards">
+      <li><img src="pictures/kezelo.jpg" width="1000" height="1333" alt="" loading="lazy"><h3>MezoLux ST</h3><p>Foto-elektroporációs, sejtaktív fiatalítás tű nélkül.</p><a class="button quiet" href="#mezolux">Részletek</a></li>
+      <li><img src="pictures/arc.jpg" width="1200" height="896" alt="" style="object-position: 76%" loading="lazy"><h3>Smart Hydron AI</h3><p>Intelligens, több lépcsős arcregenerálás.</p><a class="button quiet" href="#hydron">Részletek</a></li>
+      <li><img src="pictures/haj.jpg" width="1200" height="896" alt="" style="object-position: 90%" loading="lazy"><h3>Fejbőr és haj</h3><p>Mélyrétegű ápolás a dús, egészséges hajért.</p><a class="button quiet" href="#haj">Részletek</a></li>
+      <li><img src="pictures/masszazs.jpg" width="1000" height="1333" alt="" loading="lazy"><h3>Gyógymasszázs</h3><p>Célzott mozgásszervi regeneráció és testterápia.</p><a class="button quiet" href="#masszazs">Részletek</a></li>
+    </ul>
+
+    <div id="mezolux" class="split">
+      <img src="pictures/kezelo.jpg" width="1000" height="1333" alt="A szalon kezelőszobája a kezelőággyal és a készülékkel" loading="lazy">
+      <div>
+        <h2>MezoLux ST</h2>
+        <p class="lead">Eredeti spanyol fejlesztésű készülék, amely tű és fájdalom nélkül juttatja a hatóanyagokat a bőr mélyebb rétegeibe, miközben feszesít, kontúroz és feltölt.</p>
+        <ul class="points">
+          <li>Mélyrétegű, sejtszintű megújulás</li>
+          <li>Az arc, a dekoltázs és a kontúrok azonnali feszesítése</li>
+          <li>Fénymátrix-terápia a sejtek revitalizálásához</li>
+          <li>Személyre szabott prémium szérumkoktél</li>
+        </ul>
+        <details>
+          <summary>Hogyan működik?</summary>
+          <p>A hagyományos kozmetikai kezeléseknél a hatóanyagok nagy része a bőr legfelső védőrétegén, a szarurétegen reked. A MezoLux ST két technológiát egyesít, hogy ezen átjusson.</p>
+          <p><strong>Elektroporáció, vagyis tű nélküli mezoterápia:</strong> a készülék átmenetileg megnyitja a sejthártya mikroszkopikus csatornáit, így a nagy molekulájú szérumok a bőr mélyebb rétegeibe jutnak.</p>
+          <p><strong>Fototerápia, nagy intenzitású LED-fénnyel:</strong> a kezelőfejek fényhullámai közben serkentik a sejtek kollagén- és elasztintermelését, fokozzák a keringést és javítják a hatóanyagok beépülését.</p>
+        </details>
+        <details>
+          <summary>Mire való a 6 kezelőfej?</summary>
+          <p><strong>Finom vonalak és szemkörnyék:</strong> kis méretű fejek a mimikai ráncok, a szarkalábak és a szem körüli érzékeny bőr pontos feltöltésére.</p>
+          <p><strong>Arc, nyak és dekoltázs:</strong> közepes és nagy felületű fejek a kontúrok emelésére, a bőr tömörségének visszaállítására és mély hidratálásra.</p>
+          <p><strong>Test:</strong> célzott fejek a feszesítéshez és a szövetszerkezet javításához.</p>
+        </details>
+        <details>
+          <summary>Miben nyújt többet a hagyományos kezeléseknél?</summary>
+          <p>Csak kevés szalonban elérhető technológia, amely a sejtek károsítása és tűk használata nélkül jut át a bőr természetes védőgátján.</p>
+          <p>A 6 fejnek és az állítható paramétereknek köszönhetően minden lépés a bőröd aktuális állapotához igazítható.</p>
+          <p>A bőr már az első alkalom után feltöltődik, kisimul és ragyogóvá válik, a mélyben pedig elindul a hosszú távú kollagénszintézis.</p>
+        </details>
+      </div>
+    </div>
+
+    <div id="hydron" class="split">
+      <div>
+        <h2>Smart Hydron AI</h2>
+        <p class="lead">Mélytisztítás, hidroabrázió és intelligens hatóanyag-bevitel egyetlen komplex kezelésben, a ragyogó, tiszta és hidratált bőrképért.</p>
+        <p>Kiváló választás fontos események előtt, vagy a megfáradt bőr azonnali életre keltésére.</p>
+        <ul class="points">
+          <li><strong>Intelligens, kíméletes mélytisztítás:</strong> mesterséges intelligencia által vezérelt protokoll, a bőr állapotához igazítva</li>
+          <li><strong>Kíméletes hidroabrázió:</strong> a felső réteg finom letisztítása az egyenletes bőrképért</li>
+          <li><strong>Hatóanyag-bevitel és mélyhidratálás:</strong> célzott szérumok a mélyebb rétegekbe juttatva</li>
+          <li><strong>Ragyogó, selymes bőrkép:</strong> látványos eredmény egyetlen kezelés után</li>
+        </ul>
+      </div>
+      <img src="pictures/arc.jpg" width="1200" height="896" alt="Arckezelés közben, fehér törölközővel" loading="lazy">
+    </div>
+
+    <div id="haj" class="split">
+      <img src="pictures/haj.jpg" width="1200" height="896" alt="Hajkezelés: ecsettel viszik fel az ápolót a vendég hajára" loading="lazy">
+      <div>
+        <h2>Fejbőr és haj</h2>
+        <p class="lead">Intelligens hatóanyag-bevitelt és fénymátrix-terápiát kombinálunk professzionális haj- és fejbőrszérumokkal.</p>
+        <ul class="points">
+          <li>Hatóanyag-bevitel a fejbőr mélyrétegeibe</li>
+          <li>Fénymátrix-terápia a sejtek revitalizálásához</li>
+          <li>Személyre szabott haj- és fejbőrszérumok</li>
+          <li>Dús, egészséges haj és egyensúlyba hozott fejbőr</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="masszazs" class="split" aria-labelledby="masszazs-cim">
+    <div>
+      <h2 id="masszazs-cim">Gyógymasszázs</h2>
+      <p class="lead">Célzott mozgásszervi regeneráció. Nálunk a masszázs nem csupán felületi relaxáció.</p>
+      <p>A modern életmód, a stressz és a mozgásszegény mindennapok lenyomatot hagynak a testen. Szakemberünk alapos anatómiai tudással segít helyreállítani a test természetes egyensúlyát. Minden kezelést állapotfelmérés előz meg, az intenzitást pedig a te kényelmedhez igazítjuk.</p>
+      <a class="button quiet" href="#masszazs-arak">Masszázsárak</a>
+    </div>
+    <ul class="points">
+      <li><h3>Célzott gyógymasszázs és izomcsomó-oldás</h3><p>Trigger-pont terápia a nyak, a váll, a hát és a derék krónikus feszültségeire. Oldja a blokkokat, javítja a vér- és nyirokkeringést.</p></li>
+      <li><h3>Mélyizom- és sportregeneráló terápia</h3><p>Erőteljes kezelés sportolóknak, illetve fokozott fizikai és mentális terhelés mellett. Gyorsítja az izomregenerációt, és segít megelőzni a sérüléseket.</p></li>
+      <li><h3>Komplex gerinc- és testterápia</h3><p>Részletes állapotfelméréssel. A gyógymasszázs és a nyújtási, regenerációs technikák ötvözete a teljes mozgatórendszer harmóniájáért.</p></li>
+    </ul>
+  </section>
+
+  <section id="csomagok" aria-labelledby="csomagok-cim">
+    <h2 id="csomagok-cim">Csomagok és árak</h2>
+    <p class="lead">Bevezető arckezelési csomagok nyitási kedvezménnyel. Legyél az elsők között, akik kipróbálják!</p>
+    <div class="plans">
+      <article>
+        <h3>Royal Glow csomag</h3>
+        <p>Fontos események előtt, vagy a megfáradt bőr azonnali életre keltésére.</p>
+        <ul class="points">
+          <li>Intelligens, kíméletes mélytisztítás és hidroabrázió</li>
+          <li>Foto-elektroporációs, sejtszintű hatóanyag-bevitel</li>
+          <li>Személyre szabott prémium szérumkoktél</li>
+          <li>Fényterápiás sejtregenerálás</li>
+        </ul>
+        <p><strong>Várható eredmény:</strong> azonnal feszesebb, feltöltött, selymes és ragyogó arcbőr.</p>
+        <a class="button" href="#foglalas">Foglalás kedvezménnyel</a>
+      </article>
+      <article>
+        <h3>AI Time-Rewind kúra</h3>
+        <p>3 vagy 5 alkalmas intenzív program a tartós bőrfiatalításért és szerkezetátépítésért.</p>
+        <ul class="points">
+          <li>Összetett Hydron AI bőrfelszín-megújítás és mélytisztítás</li>
+          <li>Célzott foto-elektroporációs feszesítés és kontúrozás</li>
+          <li>Prémium peptid- és hialuronkoncentrátum mélyzárása</li>
+        </ul>
+        <p><strong>Várható eredmény:</strong> látványosan csökkenő ráncok, feszes kontúrok és hosszan tartó hidratáltság.</p>
+        <a class="button" href="#foglalas">Foglalás kedvezménnyel</a>
+      </article>
+    </div>
+    <div id="masszazs-arak" class="plans">
+      <article>
+        <h3>Precision Health &amp; Relief</h3>
+        <p>Célzott gyógymasszázs ülőmunkát végzőknek, hát- és nyakfájdalommal küzdőknek.</p>
+        <ul class="points">
+          <li>Részletes állapotfelmérés és problémafeltárás</li>
+          <li>Intenzív, mélyrétegű gyógy- és trigger-pont masszázs</li>
+        </ul>
+        <p class="price">22&nbsp;000&nbsp;Ft <small>50 perc</small><br>28&nbsp;000&nbsp;Ft <small>80 perc</small></p>
+        <a class="button quiet" href="#foglalas">Időpontot foglalok</a>
+      </article>
+      <article>
+        <h3>Deep Muscle Recovery</h3>
+        <p>Sport- és mélyizom-terápia: a teljes testet átdolgozó kezelés fokozott terhelésre.</p>
+        <ul class="points">
+          <li>Mélyizom-átdolgozás és nyirokkeringést serkentő technikák</li>
+          <li>Célzott izomlazítás és ízületi mobilizáció</li>
+        </ul>
+        <p class="price">26&nbsp;000&nbsp;Ft <small>60 perc</small><br>34&nbsp;000&nbsp;Ft <small>90 perc</small></p>
+        <a class="button quiet" href="#foglalas">Időpontot foglalok</a>
+      </article>
+      <article>
+        <h3>Total Body Balance kúra</h3>
+        <p>5 alkalmas, legkedveltebb programunk krónikus panaszok enyhítésére.</p>
+        <ul class="points">
+          <li>5 alkalom személyre szabott gyógymasszázs-terápia</li>
+          <li>Egyéni tartásjavító és életmódbeli tanácsadás</li>
+        </ul>
+        <p class="price">99&nbsp;000&nbsp;Ft <small>5 alkalom</small><br><small><s>110&nbsp;000&nbsp;Ft</s> helyett</small></p>
+        <a class="button quiet" href="#foglalas">Időpontot foglalok</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- Az előtte-utána fotók ide kerülhetnek, ha biztosan a szalon saját vendégeiről készültek, és ők hozzájárultak. -->
+  <section id="eredmenyek" aria-labelledby="eredmenyek-cim">
+    <h2 id="eredmenyek-cim">Eredmények</h2>
+    <p class="lead">Számos kezelésünknek már az alkalom végén látszik az eredménye, a tartós szerkezetátépítés pedig a kúrák során alakul ki.</p>
+    <div class="plans">
+      <article>
+        <h3>MezoLux ST</h3>
+        <ul class="points">
+          <li>Arc- és nyakkontúr feszesítése</li>
+          <li>Szemkörnyék liftingje és feszesítése</li>
+          <li>Nyak és dekoltázs szerkezetének javítása</li>
+        </ul>
+      </article>
+      <article>
+        <h3>Smart Hydron AI</h3>
+        <ul class="points">
+          <li>Szemkörnyéki ráncok korrekciója</li>
+          <li>Ragyogó, tiszta, egyenletes bőrkép</li>
+        </ul>
+      </article>
+      <article>
+        <h3>Arckezelési csomagok</h3>
+        <ul class="points">
+          <li>Azonnali arclifting és hidratálás</li>
+          <li>Bőrtónus és textúra egységesítése</li>
+          <li>Bőrtisztítás és gyulladáscsökkentés</li>
+        </ul>
+      </article>
+      <article>
+        <h3>Fejbőr és haj</h3>
+        <ul class="points">
+          <li>Fejbőr- és hajdúsító terápia</li>
+          <li>Hajsűrűség helyreállítása</li>
+          <li>A fejbőr megújulása</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="foglalas" class="split booking" aria-labelledby="foglalas-cim">
+    <div>
+      <h2 id="foglalas-cim">Foglalás</h2>
+      <p class="lead">Nem tudod, melyik kezelés illik hozzád? Írj vagy hívj minket, és személyesen segítünk választani.</p>
+      <!-- Nincs mögötte szerver: a script.js a látogató saját levelezőjében nyit meg egy kitöltött levelet. -->
+      <form method="dialog">
+        <label>Kezelés
+          <select name="Kezelés">
+            <option>Még nem tudom, segítsetek választani</option>
+            <optgroup label="Kezelések">
+              <option>MezoLux ST</option>
+              <option>Smart Hydron AI</option>
+              <option>Fejbőr- és hajkezelés</option>
+              <option>Gyógymasszázs</option>
+            </optgroup>
+            <optgroup label="Csomagok">
+              <option>Royal Glow csomag</option>
+              <option>AI Time-Rewind kúra</option>
+              <option>Precision Health &amp; Relief</option>
+              <option>Deep Muscle Recovery</option>
+              <option>Total Body Balance kúra</option>
+            </optgroup>
+          </select>
+        </label>
+        <label>Nap <input name="Nap" type="date" required></label>
+        <label>Időpont <input name="Időpont" type="time" required></label>
+        <label>Név <input name="Név" type="text" autocomplete="name" required></label>
+        <label>Telefonszám <input name="Telefonszám" type="tel" autocomplete="tel" required></label>
+        <button class="button">Időpontot kérek e-mailben</button>
+        <output></output>
+      </form>
+    </div>
+    <div class="contact">
+      <h3>Elérhetőség</h3>
+      <ul class="points">
+        <li><a href="tel:+36209253446">+36 20 925 3446</a></li>
+        <li><a href="mailto:sargavirag22@gmail.com">sargavirag22@gmail.com</a></li>
+        <li>1029 Budapest, Muhar utca 7.<br>II. kerület, Pesthidegkút</li>
+        <li>Hétfőtől péntekig 10:00–20:00<br>Szombaton 10:00–18:00<br>Vasárnap 10:00–12:00</li>
+      </ul>
+      <p>Minden kezeléshez előzetes időpontfoglalás szükséges.</p>
+    </div>
+  </section>
+
+  <section id="szakemberek" aria-labelledby="szakemberek-cim">
+    <h2 id="szakemberek-cim">Szakemberek</h2>
+    <p class="lead">Egészségügyi egyetemen szerzett szakképesítés, több mint 32 szakmai oklevél és elismerés, sokéves tapasztalat.</p>
+    <ul class="team">
+      <li><div class="portrait">Fotó helye</div><h3>Szakember neve</h3><p>Gyógymasszázs és testterápia</p></li>
+      <li class="wide">
+        <ul class="points">
+          <li><strong>Alapos anatómiai tudás:</strong> az összetett mozgásszervi problémákat is átfogóan kezeli</li>
+          <li><strong>Bizonyított eredmények:</strong> számos visszatérő vendégünk számol be a krónikus fájdalmak csökkenéséről, a mozgástartomány javulásáról és gyorsabb felépülésről</li>
+          <li><strong>Személyre szabott szemlélet:</strong> minden kezelést alapos állapotfelmérés előz meg</li>
+          <li><strong>Nyugodt környezet:</strong> diszkrét hangulat és kényelmes parkolás a II. kerületben</li>
+        </ul>
+      </li>
+    </ul>
+  </section>
+
+  <section id="ujdonsagok" aria-labelledby="ujdonsagok-cim">
+    <h2 id="ujdonsagok-cim">Újdonságok</h2>
+    <div class="news">
+      <article>
+        <img src="pictures/teszt-ajak.jpg" width="1000" height="1000" alt="" loading="lazy">
+        <h3>Nyitási kedvezmény a bevezető csomagokra</h3>
+        <p class="date">Októbertől</p>
+        <p>Legyél az elsők között, akik megtapasztalják a prémium szépségápolást a II. kerületben: a Royal Glow csomag és az AI Time-Rewind kúra most kedvezménnyel foglalható.</p>
+        <a class="button quiet" href="#csomagok">Megnézem a csomagokat</a>
+      </article>
+      <article>
+        <img src="pictures/kert.jpg" width="900" height="1200" alt="A szalon pihenőkertje két fotellel" loading="lazy">
+        <h3>Új szalon pihenőkerttel</h3>
+        <p class="date">Októbertől</p>
+        <p>Prémium környezetben berendezett szalon vár a II. kerületben, privát terasszal és pihenőkerttel.</p>
+      </article>
+      <article>
+        <img src="pictures/teszt-szem.jpg" width="1000" height="1000" alt="" loading="lazy">
+        <h3>MezoLux ST a szalonban</h3>
+        <p class="date">Technológia</p>
+        <p>Tű nélküli, spanyol fejlesztésű bőrfiatalítás, amely csak kevés szalonban érhető el.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="gyik" aria-labelledby="gyik-cim">
+    <h2 id="gyik-cim">Gyakori kérdések</h2>
+    <div class="faq">
+      <details>
+        <summary>Mennyi idő alatt látszik eredmény a kezelések után?</summary>
+        <p>Számos kezelésünk már az alkalom végén látható eredményt hoz: például a foto-elektroporációs feszesítés és a Royal Glow ragyogó, feltöltött arcbőrt ad. A tartós szerkezetátépítés a kúrák (a 3 vagy 5 alkalmas AI Time-Rewind és a Total Body Balance) során, heti vagy havi rendszerességgel alakul ki.</p>
+      </details>
+      <details>
+        <summary>Fájdalommentes a bőrfiatalító kezelés?</summary>
+        <p>Igen. A foto-elektroporáció tű és fájdalom nélkül juttatja a hatóanyagokat a bőr mélyebb rétegeibe, a Smart Hydron AI pedig kíméletes hidroabráziós technológiát használ. A gyógymasszázsnál az intenzitást az állapotfelmérés után a te kényelmedhez igazítjuk.</p>
+      </details>
+      <details>
+        <summary>Mennyibe kerül egy gyógymasszázs alkalom?</summary>
+        <p>A célzott gyógymasszázs 50 perces alkalma 22&nbsp;000&nbsp;Ft, a 80 perces 28&nbsp;000&nbsp;Ft. A Deep Muscle Recovery sportterápia 60 percre 26&nbsp;000&nbsp;Ft, 90 percre 34&nbsp;000&nbsp;Ft. A legkedveltebb, 5 alkalmas Total Body Balance kúra 99&nbsp;000&nbsp;Ft (110&nbsp;000&nbsp;Ft helyett).</p>
+      </details>
+      <details>
+        <summary>Hol található a SORA Studio, és mikor van nyitva?</summary>
+        <p>Budapest II. kerületében, Pesthidegkúton, a Muhar utca 7. alatt. Nyitvatartás: hétfőtől péntekig 10:00–20:00, szombaton 10:00–18:00, vasárnap 10:00–12:00.</p>
+      </details>
+      <details>
+        <summary>Szükséges előzetes időpontfoglalás?</summary>
+        <p>Igen, minden kezeléshez. Telefonon a <a href="tel:+36209253446">+36 20 925 3446</a> számon, e-mailben a <a href="mailto:sargavirag22@gmail.com">sargavirag22@gmail.com</a> címen foglalhatsz, és személyesen segítünk kiválasztani a hozzád illő kezelést.</p>
+      </details>
+      <details>
+        <summary>Mi a különbség a MezoLux ST és a Smart Hydron AI között?</summary>
+        <p>A MezoLux ST a sejtszintű hatóanyag-bevitelre összpontosít: tű nélkül juttatja a prémium szérumokat a bőr mélyebb rétegeibe, feszesítésért és kontúrozásért. A Smart Hydron AI több lépcsős bőrmegújítás: mélytisztítás, kíméletes hidroabrázió és intelligens hatóanyag-bevitel a ragyogó, tiszta bőrképért.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer id="lablec">
+  <div>
+    <img class="footer-logo" src="pictures/logo-kicsi.jpg" width="320" height="320" alt="SORA Health &amp; Beauty" loading="lazy">
+  </div>
+  <div>
+    <h3>Kapcsolat</h3>
+    <p>1029 Budapest, Muhar utca 7.</p>
+    <p><a href="tel:+36209253446">+36 20 925 3446</a></p>
+    <p><a href="mailto:sargavirag22@gmail.com">sargavirag22@gmail.com</a></p>
+  </div>
+  <div>
+    <h3>Nyitvatartás</h3>
+    <p>Hétfőtől péntekig 10:00–20:00</p>
+    <p>Szombaton 10:00–18:00</p>
+    <p>Vasárnap 10:00–12:00</p>
+  </div>
+  <div>
+    <h3>Időpontfoglalás</h3>
+    <p>Személyesen segítünk kiválasztani a hozzád illő kezelést.</p>
+    <a class="button quiet" href="#foglalas">Időpontot foglalok</a>
+  </div>
+  <p class="legal">© 2026 SORA Szépség és Egészség Studio. Minden jog fenntartva.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
